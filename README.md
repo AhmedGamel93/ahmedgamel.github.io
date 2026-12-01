@@ -9,7 +9,7 @@
 
 A fast, single-screen personal portfolio for a Senior QA Engineer. Built with plain **HTML, CSS and JavaScript**: no framework, no build step, no package install. It runs offline by opening `index.html`.
 
-**Live site:** https://ahmed-gamel.netlify.app
+**Live site:** https://ahmedgamel93.github.io/ahmedgamel.github.io/
 
 ![Home](docs/screenshots/home.jpg)
 
